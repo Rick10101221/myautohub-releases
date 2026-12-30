@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · MyAutoHub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="name" href="./">MyAutoHub</a><nav><a href="./">Home</a><a href="privacy.html" aria-current="page">Privacy</a></nav></header>
+<main>
+<h1>Privacy policy</h1>
+<p class="lead">Effective December 29, 2026</p>
+
+<p>MyAutoHub is an app for iPhone and Mac that keeps track of a car's maintenance. This page explains what it reads, what it keeps, where it keeps it, and who else sees it.</p>
+
+<div class="note"><strong>You can use MyAutoHub without signing in.</strong> Your car records live on your device. If you choose Google Drive sync, a copy also lives in your Google account. Sending a bug report shares the report with the developer.</div>
+
+<h2>Where your data is kept</h2>
+<p>MyAutoHub stores your vehicle records on your iPhone or Mac. If you sign in for sync, MyAutoHub uses its own hidden folder in your Google Drive to keep your devices in step. MyAutoHub keeps sign-in tokens and connection keys in the device’s Keychain. Each connection is optional.</p>
+
+<h2>Bug reports and replies</h2>
+<p>When you send a report, MyAutoHub sends your description, app version and build, device model, operating system, time, and a device-specific report identifier. You can include screenshots and diagnostic details such as which connections are enabled, when they last ran, and the screens you recently used. Check the preview and remove personal information before sending. Replies and any screenshots you attach go through the same service.</p>
+<p>Supabase processes reports and stores screenshots in private storage. The developer reads and responds to reports in a private GitHub repository. The report service uses a device key to retrieve your conversations and stores a hash of the key with the report. The public download repository does not contain reports. Someone with a screenshot link can view it until the link expires, usually after one year.</p>
+<p>Reports and attachments are kept for troubleshooting and follow-up until the developer removes them. A link expiring does not delete the file. Deleting local car data does not remove reports already sent. To request deletion, email <a href="mailto:rickeshkhilnani@gmail.com">rickeshkhilnani@gmail.com</a> with the report number from <strong>My reports</strong>. Please omit bank credentials, connection tokens and account passwords.</p>
+
+<h2>What each connection reads and keeps</h2>
+<table>
+<tr><th>Connection</th><th>What MyAutoHub reads</th><th>What it keeps</th></tr>
+<tr><td>Your car</td><td>What you type: the car's make, model, year, VIN if you give it, mileage, and how you drive.</td><td>All of it, to work out what's due.</td></tr>
+<tr><td>Google sign-in and Google Drive</td><td>Your Google account's email address, and the files MyAutoHub itself made in Drive's hidden app folder. It can't see your other Drive files.</td><td>Your email address, to show which account syncs.</td></tr>
+<tr><td>Google Calendar (read-only)</td><td>Events in the calendars you tick, from 90 days ahead back to the past month (a year back the first time): their title, time, location and description.</td><td>Events that look like car appointments. For other events, only their title and time, so MyAutoHub can show what it left out and doesn't look at them again.</td></tr>
+<tr><td>Calendars on your iPhone or Mac (read-only)</td><td>The same, from calendars on the device, if you allow it.</td><td>The same.</td></tr>
+<tr><td>Gmail (send only)</td><td>Nothing. MyAutoHub can't read your email.</td><td>The address you send alerts to. Alerts are sent from your own Gmail, to that address only.</td></tr>
+<tr><td>Microsoft OneNote (read-only)</td><td>Your notebooks' and sections' names and page titles, to pick from, and then the one page you pick, once a day.</td><td>The services and mileage written on that page, and which page it is.</td></tr>
+<tr><td>Bank and card charges, through SimpleFIN (read-only)</td><td>Recent charges on the accounts you connect at SimpleFIN.</td><td>Charges that are for the car. For other charges, only the merchant's name, so it isn't looked at again.</td></tr>
+<tr><td>Carfax reports</td><td>The report you choose to add.</td><td>The services and mileage in it.</td></tr>
+<tr><td>Vehicle lookup and recalls (NHTSA)</td><td>The app sends the vehicle details needed for a lookup, such as year, make and model. If you enter a VIN for decoding, it sends that VIN.</td><td>The vehicle details, recall results and completion status.</td></tr>
+<tr><td>App updates</td><td>GitHub receives update checks and Mac downloads, including ordinary connection information such as an IP address.</td><td>The app remembers a version you choose to skip.</td></tr>
+</table>
+
+<h2>Claude Haiku (optional)</h2>
+<p>MyAutoHub can use Claude Haiku, an AI model made by Anthropic, to read notes, Carfax reports, calendar events and charges more accurately. It's off unless you turn it on in Settings with your own Anthropic API key. When it's on, the text being read is sent from your device to Anthropic under your own Anthropic account, and Anthropic's terms and privacy policy apply to it. When it's off, everything is read on your device.</p>
+
+<h2>Google user data</h2>
+<p>MyAutoHub's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. In particular:</p>
+<ul>
+<li>Google Calendar data is used only to find your car appointments, remind you about them and record what was done.</li>
+<li>Gmail access is used only to send the alerts you turn on, to the address you choose.</li>
+<li>Google Drive access is limited to MyAutoHub's own hidden app folder, used only to keep your devices in step.</li>
+<li>Google user data is not sold, not used for advertising, not used to train AI models, and used only for the features described here. If you enable Claude with your own key, the app may send relevant text to Anthropic for analysis.</li>
+<li>The developer cannot browse your Google account. If you put Google data in a support message or screenshot, the developer can read what you send to help with your request.</li>
+</ul>
+
+<h2>What MyAutoHub doesn't do</h2>
+<ul>
+<li>No ads, analytics or tracking.</li>
+<li>MyAutoHub does not sell your data. It uses the services described above to provide the features you choose.</li>
+<li>No changes to your calendars, notes, bank accounts or Drive files other than its own.</li>
+</ul>
+
+<h2>Removing your data</h2>
+<p>In Settings, <strong>Delete all data</strong> removes your car records from this device or, if you choose, from your synced devices and MyAutoHub’s folder in Google Drive. Disconnecting a connection in Settings stops it straight away. You can also remove MyAutoHub's access at any time from your <a href="https://myaccount.google.com/permissions">Google account</a> or <a href="https://account.live.com/consent/Manage">Microsoft account</a>, or turn off its calendar access in your device's Settings.</p>
+
+<h2>Children</h2>
+<p>MyAutoHub isn't meant for children under 13, and doesn't knowingly collect data from them.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted here with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy: <a href="mailto:rickeshkhilnani@gmail.com">rickeshkhilnani@gmail.com</a>.</p>
+</main>
+<footer>MyAutoHub · <a href="./">Home</a> · <a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
